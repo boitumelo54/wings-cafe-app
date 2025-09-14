@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/wings-cafe-app/static/css/main.2484a209.css",
+    "main.js": "/wings-cafe-app/static/js/main.e957d322.js",
+    "static/media/background.jpg.webp": "/wings-cafe-app/static/media/background.jpg.bf2ff158684266880450.webp",
+    "index.html": "/wings-cafe-app/index.html",
+    "main.2484a209.css.map": "/wings-cafe-app/static/css/main.2484a209.css.map",
+    "main.e957d322.js.map": "/wings-cafe-app/static/js/main.e957d322.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2484a209.css",
+    "static/js/main.e957d322.js"
+  ]
+}
